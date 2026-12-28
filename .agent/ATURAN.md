@@ -59,10 +59,19 @@ Berlaku untuk semua anggota dan semua AI. Kalau aturan ini bertentangan dengan p
 - Menambah fitur atau mengubah ruang lingkup tanpa kesepakatan kelompok.
 - Menempelkan kode yang tidak kamu pahami. Kalau dosen bertanya, kamu harus bisa menjelaskan.
 
-## D. Sebelum menyerahkan pekerjaan
+## D. Log keputusan dan perubahan
+
+- **Sebelum** menulis bab atau mengubah kode, baca log keputusan supaya tidak melawan keputusan yang berlaku.
+- **Sesudah** membuat keputusan atau perubahan yang berarti (isi, ruang lingkup, fitur, format, jawaban perusahaan yang mengubah isi), tambah satu baris di log.
+- Log utama: Google Sheet "[LOG] Keputusan dan perubahan" (Drive kelompok, folder `docs`). Keputusan yang mengubah kode juga dicatat di [`docs/KEPUTUSAN-APLIKASI.md`](../docs/KEPUTUSAN-APLIKASI.md) lewat *pull request*.
+- Jangan menghapus baris lama. Kalau berubah, tandai "Diganti oleh No. X" lalu tulis baris baru.
+- Kalau AI membantu menyusun baris log, tulis "(dibantu AI)" di kolom "Dicatat oleh". AI tidak boleh membuat keputusan sendiri; ia hanya mencatat keputusan anggota.
+
+## E. Sebelum menyerahkan pekerjaan
 
 - [ ] Tulisan sudah diparafrasa dengan bahasa sendiri.
 - [ ] Setiap definisi/teori punya sitasi, dan sumbernya sudah dibuka.
 - [ ] Data yang belum pasti sudah diberi stabilo kuning.
 - [ ] Tidak ada frasa "laporan KKP", "pedoman", "saya", atau "kami".
+- [ ] Keputusan atau perubahan sudah dicatat di log.
 - [ ] Aku bisa menjelaskan bagian ini tanpa melihat AI.

@@ -4,6 +4,8 @@ Status: **usulan, 28 Des 2026**. Boleh ditukar kalau ada yang lebih cocok; kabar
 
 Semua pertanyaan yang harus dijawab (ke perusahaan, anggota, dan dosen) dikumpulkan di satu Google Sheet **"[PERTANYAAN] Daftar yang harus dijawab"** di folder utama Drive kelompok. Jawaban sengaja **tidak** ditaruh di repo ini karena repo publik dan jawabannya memuat data perusahaan.
 
+Keputusan dan perubahan dicatat di Google Sheet **"[LOG] Keputusan dan perubahan"** (folder `docs` Drive) dan, untuk kode, di [`docs/KEPUTUSAN-APLIKASI.md`](../docs/KEPUTUSAN-APLIKASI.md).
+
 Bahan utama:
 - Google Doc revisi di Drive "Dokumen Laporan": `[BAB I] Pendahuluan (Revisi 1)`, `[BAB II] Organisasi (Revisi 1)`, `[BAB III] Infrastruktur (Revisi 1)`. **Versi asli yang dikirim ke dosen jangan diubah.**
 - Catatan revisi dosen (24 Des 2026) dan alasannya: dokumen "Catatan revisi BAB I–III" (tautan ada di grup).
