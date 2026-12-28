@@ -1,6 +1,7 @@
 # Sistem Monitoring Persediaan dan Kedaluwarsa Barang
 
 **Rancang Bangun Sistem Monitoring Persediaan dan Kedaluwarsa Barang dengan Notifikasi Otomatis Menggunakan Java pada PT Mitra Tiga Sepakat**
+> **Kelompok KKP:** sebelum memakai AI atau mengambil tugas, baca folder [`.agent/`](.agent/README.md) (aturan AI, konteks proyek, pembagian tugas).
 
 Aplikasi desktop Java Swing (NetBeans) untuk memantau stok bahan baku food ingredient (karung 25 kg) dan produk hasil kemas ulang, melacak tanggal kedaluwarsa per batch, dan memberi notifikasi otomatis.
 
