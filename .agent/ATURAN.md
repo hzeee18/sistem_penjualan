@@ -36,6 +36,7 @@ Berlaku untuk semua anggota dan semua AI. Kalau aturan ini bertentangan dengan p
 - Mengarang tanggal KKP, nama narasumber, hasil wawancara, hasil pengujian, atau tangkapan layar.
 - Menulis tahapan yang belum dilakukan sebagai sudah selesai (misalnya "aplikasi telah diuji").
 - Menyimpulkan barang di BAP 9 Maret 2026 dimusnahkan **karena kedaluwarsa** sebelum ada konfirmasi Warehouse.
+- Menulis bahwa seluruh kode dibuat di laptop praktikan yang tercantum di BAB III. Tulis laptop itu sebagai perangkat untuk **menjalankan dan menguji** aplikasi, dan pastikan pengujian serta tangkapan layar memang diambil di sana.
 - Menulis bahwa aplikasi **menggantikan Accurate**. Keputusan kelompok: Accurate tetap catatan resmi (FAT), aplikasi menjadi catatan kerja gudang per kedatangan barang.
 - Menulis FEFO sebagai aturan wajib. FEFO adalah **rekomendasi**; Head Warehouse tetap menyetujui.
 - Mengubah Google Doc versi **asli yang sudah dikirim ke dosen**. Kerjakan revisi di salinan **"(Revisi 1)"**.

@@ -24,7 +24,9 @@ Catatan: kemampuan Annisa, Lulu, dan Khofifah di luar tugas di atas belum diketa
 
 ## Pekerjaan aplikasi (cabang `development`)
 
-Penanggung jawab: Hidayatunnaimah, dibantu Nurhalizah. Uji coba di laptop Annisa.
+Penanggung jawab: Hidayatunnaimah, dibantu Nurhalizah.
+
+**Penting:** laptop yang dicantumkan di BAB III sebagai perangkat praktikan adalah laptop Annisa. Karena itu aplikasi **harus benar-benar dijalankan dan diuji di laptop Annisa**, dan semua tangkapan layar BAB IV F serta hasil pengujian diambil dari sana. Naskah menyebut laptop itu sebagai perangkat untuk menjalankan dan menguji aplikasi, **bukan** tempat seluruh kode ditulis.
 
 | No | Pekerjaan | Dasar | Menunggu jawaban |
 |---|---|---|---|
